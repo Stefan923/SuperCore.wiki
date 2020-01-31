@@ -11,4 +11,4 @@ Here are a list of SuperCore Lite commands that you can use after installing the
 | /donorchat \<message\> | supercore.donorchat.send, supercore.donorchat.receive | Sends a message on donors chat. |
 | /fly \<player\> | supercore.fly | Enables/Disables someone's flight mode. |
 | /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
-| /gamemode [player] \<type\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
+| /gamemode [player] \<type\> | supercore.gamemode, supercore.gamemode.survival, supercore.gamemode.creative, supercore.gamemode.adventure, supercore.gamemode.spectator | Changes someone's gamemode. |
