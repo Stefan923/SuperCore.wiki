@@ -1,6 +1,6 @@
-# SuperCore Lite Commands
+# SuperCore Commands
 
-Here are a list of SuperCore Lite commands that you can use after installing the plugin.
+Here are a list of SuperCore commands that you can use after installing the plugin.
 
 | Command | Permission | Description |
 | :---: | :---: | :---: |
@@ -10,5 +10,6 @@ Here are a list of SuperCore Lite commands that you can use after installing the
 | /broadcast \<message\> | supercore.broadcast | Sends a broadcast message to all players. |
 | /donorchat \<message\> | supercore.donorchat.send, supercore.donorchat.receive | Sends a message on donors chat. |
 | /fly \<player\> | supercore.fly | Enables/Disables someone's flight mode. |
-| /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
 | /gamemode [player] \<type\> | supercore.gamemode, supercore.gamemode.survival, supercore.gamemode.creative, supercore.gamemode.adventure, supercore.gamemode.spectator | Changes someone's gamemode. |
+| /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
+| /language \<lang_name\|list\> | supercore.language | Changes own language. |
