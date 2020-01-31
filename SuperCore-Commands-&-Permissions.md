@@ -12,4 +12,4 @@ Here are a list of SuperCore commands that you can use after installing the plug
 | /fly \<player\> | supercore.fly | Enables/Disables someone's flight mode. |
 | /gamemode [player] \<type\> | supercore.gamemode, supercore.gamemode.survival, supercore.gamemode.creative, supercore.gamemode.adventure, supercore.gamemode.spectator | Changes someone's gamemode. |
 | /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
-| /language \<lang_name\|list\> | supercore.language | Changes own language. |
+| /language \<lang_name\|list\> | supercore.language | Changes own language in "lang_name". ("list" argument shows all languages) |
