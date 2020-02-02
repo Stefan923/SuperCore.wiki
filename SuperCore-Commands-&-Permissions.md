@@ -11,7 +11,9 @@ Here are a list of SuperCore commands that you can use after installing the plug
 | /donorchat \<message\> | supercore.donorchat.send, supercore.donorchat.receive | Sends a message on donors chat. |
 | /fly \<player\> | supercore.fly | Enables/Disables someone's flight mode. |
 | /gamemode [player] \<type\> | supercore.gamemode, supercore.gamemode.survival, supercore.gamemode.creative, supercore.gamemode.adventure, supercore.gamemode.spectator | Changes someone's gamemode. |
+| /god [player] | supercore.god | Changes someone's god mode. |
 | /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
 | /language \<lang_name\|list\> | supercore.language | Changes own language in "lang_name". ("list" argument shows all languages) |
 | /list | supercore.list | Shows a list of online players. |
+| /nick \<newName\>| supercore.nick, supercore.nick.format| Changes player's nickname. |
 | /whois \<player\>| supercore.whois | Shows informations about a certain player. |
