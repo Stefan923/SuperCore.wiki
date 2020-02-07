@@ -9,3 +9,4 @@ SuperCore is the most useful plugin for Spigot servers, providing core features 
 
 ## Wiki Pages
 
+Commands and permissions: [click](https://github.com/Stefan923/SuperCore/wiki/SuperCore-Commands-&-Permissions)
