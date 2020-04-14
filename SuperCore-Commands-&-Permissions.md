@@ -15,5 +15,6 @@ Here are a list of SuperCore commands that you can use after installing the plug
 | /helpop \<message\> | supercore.helpop.send, supercore.helpop.receive | Sends a message on help chat. |
 | /language \<lang_name\|list\> | supercore.language | Changes own language in "lang_name". ("list" argument shows all languages) |
 | /list | supercore.list | Shows a list of online players. |
-| /nick \<newName\>| supercore.nick, supercore.nick.format| Changes player's nickname. |
-| /whois \<player\>| supercore.whois | Shows informations about a certain player. |
+| /nick \<newName\> | supercore.nick, supercore.nick.format| Changes player's nickname. |
+| /tp \<target\>, /tp <x> <y> <z>| supercore.teleport| Teleports you somewhere. |
+| /whois \<player\> | supercore.whois | Shows informations about a certain player. |
